@@ -28,7 +28,7 @@ const CategoryTagStack = () => {
 
   return (
     <LightMode>
-      <Box mb={2} ml={2} bottom={0} position="absolute" maxW="60%">
+      <Box>
         <Flex wrap="wrap" gap={2} mb={grupos.length ? 2 : 0}>
           {leyenda.map((c) => (
             // @ts-ignore

@@ -4,16 +4,12 @@ import { UserType } from "./User";
 import type { BgColor } from "../theme";
 
 export namespace GraphType {
-  export type OptativasDispatcher =
-    | { action: "override"; value: Optativa[] }
-    | { action: "edit"; value: Optativa }
-    | { action: "create"; value?: undefined }
-    | { action: "remove"; value: { id: number } };
-
   export interface Optativa {
-    id: number;
+    id: string;
     nombre: string;
     creditos: number;
+    nota: number;
+    cuatrimestre?: number;
   }
 
   export interface Credito {
