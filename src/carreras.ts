@@ -47,6 +47,15 @@ export const CARRERAS: UserType.Carrera[] = [
     creditos: {},
   },
   {
+    id: "fmed-medicina-2009",
+    link: "https://www.fmed.uba.ar/carreras/medicina/plan-de-estudios-09-res-cs-ndeg-759109-y-modificatoria-recs-2023-640-e-uba-rec",
+    ano: 2009,
+    // Plan 2861/92 con la modificación de la Res CS 7591/09. Inglés, Bioinformática y
+    // Metodología de la Investigación son "electivas" solo en el momento de cursarlas: van como obligatorias
+    graph: plan(require("./data/fmed/medicina-2009.json")),
+    creditos: {},
+  },
+  {
     id: "fadu-arquitectura-2014",
     link: "https://www.fadu.uba.ar/carrera/arquitectura/",
     ano: 2014,
@@ -366,7 +375,7 @@ export const PLANES: {
   {
     nombre: "Medicina",
     nombrecorto: "Medicina",
-    planes: ["fmed-medicina-2024"],
+    planes: ["fmed-medicina-2024", "fmed-medicina-2009"],
   },
   {
     nombre: "Arquitectura",

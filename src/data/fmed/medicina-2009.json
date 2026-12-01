@@ -1,0 +1,358 @@
+[
+  {
+    "id": "IPC",
+    "materia": "Introducción al Pensamiento Científico",
+    "categoria": "*CBC",
+    "level": -2
+  },
+  {
+    "id": "ICSE",
+    "materia": "Introducción al Conocimiento de la Sociedad y el Estado",
+    "categoria": "*CBC",
+    "level": -2
+  },
+  {
+    "id": "QUIMICA",
+    "materia": "Química",
+    "categoria": "*CBC",
+    "level": -2
+  },
+  {
+    "id": "BIOFISICA",
+    "materia": "Física e Introducción a la Biofísica",
+    "categoria": "*CBC",
+    "level": -1
+  },
+  {
+    "id": "BIOLOGIA",
+    "materia": "Biología e Introducción a la Biología Celular",
+    "categoria": "*CBC",
+    "level": -1
+  },
+  {
+    "id": "MAT",
+    "materia": "Matemática",
+    "categoria": "*CBC",
+    "level": -1
+  },
+  {
+    "id": "CBC",
+    "materia": "Ciclo Básico Común",
+    "creditos": 0,
+    "categoria": "CBC",
+    "level": 0,
+    "correlativas": "IPC-ICSE-QUIMICA-BIOFISICA-BIOLOGIA-MAT"
+  },
+  {
+    "id": "ANAT",
+    "materia": "Anatomía",
+    "categoria": "Materias Obligatorias",
+    "level": 1,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "HISTO",
+    "materia": "Histología, Biología Celular, Embriología y Genética",
+    "categoria": "Materias Obligatorias",
+    "level": 1,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "SMENTAL",
+    "materia": "Salud Mental",
+    "categoria": "Materias Obligatorias",
+    "level": 1,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "BIOETICA1",
+    "materia": "Bioética I",
+    "categoria": "Materias Obligatorias",
+    "level": 2,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "MEDFAM1",
+    "materia": "Medicina Familiar I",
+    "categoria": "Materias Obligatorias",
+    "level": 2,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "INGLES",
+    "materia": "Inglés",
+    "categoria": "Materias Obligatorias",
+    "level": 2,
+    "grupo": "Transversales",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "QBIO",
+    "materia": "Química Biológica",
+    "categoria": "Materias Obligatorias",
+    "level": 3,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "ANAT-HISTO"
+  },
+  {
+    "id": "FISIO",
+    "materia": "Fisiología y Biofísica",
+    "categoria": "Materias Obligatorias",
+    "level": 3,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "ANAT-HISTO"
+  },
+  {
+    "id": "BIOINFO",
+    "materia": "Bioinformática",
+    "categoria": "Materias Obligatorias",
+    "level": 3,
+    "grupo": "Transversales",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "METODO",
+    "materia": "Metodología de la Investigación",
+    "categoria": "Materias Obligatorias",
+    "level": 3,
+    "grupo": "Transversales",
+    "correlativas": "CBC"
+  },
+  {
+    "id": "MICRO",
+    "materia": "Microbiología, Parasitología e Inmunología",
+    "categoria": "Materias Obligatorias",
+    "level": 4,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "QBIO-FISIO"
+  },
+  {
+    "id": "PATO1",
+    "materia": "Patología I",
+    "categoria": "Materias Obligatorias",
+    "level": 4,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "QBIO-FISIO"
+  },
+  {
+    "id": "FARMA1",
+    "materia": "Farmacología I",
+    "categoria": "Materias Obligatorias",
+    "level": 4,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "QBIO-FISIO"
+  },
+  {
+    "id": "MED1",
+    "materia": "Medicina I",
+    "categoria": "Materias Obligatorias",
+    "level": 5,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "PATO1-FARMA1-MICRO"
+  },
+  {
+    "id": "PATO2",
+    "materia": "Patología II",
+    "categoria": "Materias Obligatorias",
+    "level": 5,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "PATO1-FARMA1-MICRO"
+  },
+  {
+    "id": "SP1",
+    "materia": "Salud Pública I",
+    "categoria": "Materias Obligatorias",
+    "level": 5,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "PATO1-FARMA1-MICRO"
+  },
+  {
+    "id": "MED2",
+    "materia": "Medicina II",
+    "categoria": "Materias Obligatorias",
+    "level": 6,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "FARMA2",
+    "materia": "Farmacología II",
+    "categoria": "Materias Obligatorias",
+    "level": 6,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1"
+  },
+  {
+    "id": "SP2",
+    "materia": "Salud Pública II",
+    "categoria": "Materias Obligatorias",
+    "level": 6,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "SP1"
+  },
+  {
+    "id": "BIOETICA2",
+    "materia": "Bioética II",
+    "categoria": "Materias Obligatorias",
+    "level": 6,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "BIOETICA1-PATO1-FARMA1"
+  },
+  {
+    "id": "NUTRI",
+    "materia": "Nutrición",
+    "categoria": "Materias Obligatorias",
+    "level": 7,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "IMAGENES",
+    "materia": "Diagnóstico por Imágenes",
+    "categoria": "Materias Obligatorias",
+    "level": 7,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "DERMATO",
+    "materia": "Dermatología",
+    "categoria": "Materias Obligatorias",
+    "level": 7,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "INFECTO",
+    "materia": "Infectología",
+    "categoria": "Materias Obligatorias",
+    "level": 7,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "NEUMO",
+    "materia": "Neumonología",
+    "categoria": "Materias Obligatorias",
+    "level": 8,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "NEURO",
+    "materia": "Neurología",
+    "categoria": "Materias Obligatorias",
+    "level": 8,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "PSIQUIATRIA",
+    "materia": "Psiquiatría",
+    "categoria": "Materias Obligatorias",
+    "level": 8,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "TOXICO",
+    "materia": "Toxicología",
+    "categoria": "Materias Obligatorias",
+    "level": 8,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "CIRUGIA",
+    "materia": "Cirugía General",
+    "categoria": "Materias Obligatorias",
+    "level": 9,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "UROLOGIA",
+    "materia": "Urología",
+    "categoria": "Materias Obligatorias",
+    "level": 9,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "TRAUMATO",
+    "materia": "Ortopedia y Traumatología",
+    "categoria": "Materias Obligatorias",
+    "level": 9,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "OFTALMO",
+    "materia": "Oftalmología",
+    "categoria": "Materias Obligatorias",
+    "level": 9,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "ORL",
+    "materia": "Otorrinolaringología",
+    "categoria": "Materias Obligatorias",
+    "level": 10,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "NEUROCIRUGIA",
+    "materia": "Neurocirugía",
+    "categoria": "Materias Obligatorias",
+    "level": 10,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "OBSTETRICIA",
+    "materia": "Obstetricia",
+    "categoria": "Materias Obligatorias",
+    "level": 10,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "GINECO",
+    "materia": "Ginecología",
+    "categoria": "Materias Obligatorias",
+    "level": 10,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "PEDIATRIA",
+    "materia": "Pediatría",
+    "categoria": "Materias Obligatorias",
+    "level": 11,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "MED1-PATO2"
+  },
+  {
+    "id": "MEDLEGAL",
+    "materia": "Medicina Legal y Deontología Médica",
+    "categoria": "Materias Obligatorias",
+    "level": 11,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "PSIQUIATRIA"
+  },
+  {
+    "id": "IAR",
+    "materia": "Internado Anual Rotatorio",
+    "categoria": "Fin de Carrera",
+    "level": 12,
+    "requiere": 44,
+    "requiereCBC": true
+  }
+]
