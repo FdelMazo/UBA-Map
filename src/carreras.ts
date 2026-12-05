@@ -220,6 +220,18 @@ export const CARRERAS: UserType.Carrera[] = [
     },
   },
   {
+    id: "ffyb-biotecnologia-2025",
+    link: "https://www.ffyb.uba.ar/wp-content/uploads/2025/10/Lic.-en-Biotecnologia-Plan-simplificado.pdf",
+    ano: 2025,
+    graph: plan(require("./data/ffyb/biotecnologia-2025.json")),
+    // Plan 2025 (ACS-2025-299-UBA-SG#REC), carrera nueva: rige desde los ingresantes 2026 al CBC.
+    // Las electivas son las materias de una orientación (4 en Salud Humana y Animal, 5 en Vegetal);
+    // los cursos optativos de Desarrollo Sostenible van por horas y no los contamos
+    creditos: {
+      electivas: 4,
+    },
+  },
+  {
     id: "fauba-agronomia-2017",
     link: "https://www.agro.uba.ar/carreras/agronomia",
     ano: 2017,
@@ -461,6 +473,11 @@ export const PLANES: {
     nombre: "Bioquímica",
     nombrecorto: "Bioquímica",
     planes: ["ffyb-bioquimica-2023"],
+  },
+  {
+    nombre: "Licenciatura en Biotecnología",
+    nombrecorto: "Biotecnología",
+    planes: ["ffyb-biotecnologia-2025"],
   },
   {
     nombre: "Agronomía",

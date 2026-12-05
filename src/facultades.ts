@@ -57,7 +57,7 @@ export const FACULTADES: Facultad[] = [
   {
     nombre: "Facultad de Farmacia y Bioquímica",
     nombrecorto: "FFYB",
-    planes: planes("Farmacia", "Bioquímica"),
+    planes: planes("Farmacia", "Bioquímica", "Biotecnología"),
   },
   {
     nombre: "Facultad de Agronomía",
