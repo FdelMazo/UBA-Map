@@ -145,7 +145,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 4,
-    "correlativas": "N101-N110"
+    "correlativas": "N101-N110-N106"
   },
   {
     "id": "N206",
@@ -153,7 +153,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 4,
-    "correlativas": "N105-N106-N110-N111"
+    "correlativas": "N101-N105-N106-N110-N111"
   },
   {
     "id": "N211",
@@ -161,7 +161,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 4,
-    "correlativas": "N101-N110"
+    "correlativas": "N101-N110-N105"
   },
   {
     "id": "N205",
@@ -233,7 +233,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 6,
-    "correlativas": "N201-N205"
+    "correlativas": "N201-N202"
   },
   {
     "id": "N302",
@@ -245,11 +245,11 @@
   },
   {
     "id": "N304",
-    "materia": "Medicina Interna en la Práctica de la Odontología",
+    "materia": "Medicina Interna en la Práctica Odontológica",
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 7,
-    "correlativas": "N201-N210"
+    "correlativas": "N201-N210-N110"
   },
   {
     "id": "N308",
@@ -265,7 +265,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 7,
-    "correlativas": "N210-N207-N214"
+    "correlativas": "N205-N210-N207-N214"
   },
   {
     "id": "N310",
@@ -281,7 +281,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 8,
-    "correlativas": "N111-N202-N211"
+    "correlativas": "N111-N210-N211-N201"
   },
   {
     "id": "N306",
@@ -329,7 +329,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 9,
-    "correlativas": "N302"
+    "correlativas": "N302-N310"
   },
   {
     "id": "N407",
@@ -340,20 +340,12 @@
     "correlativas": "N311"
   },
   {
-    "id": "N408",
-    "materia": "Módulo Asistencial Integrado de Baja Complejidad",
-    "categoria": "Materias Obligatorias",
-    "grupo": "Quinto Año",
-    "level": 10,
-    "correlativas": "N308-N310"
-  },
-  {
     "id": "N404",
     "materia": "Medicina Bucal I",
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 10,
-    "correlativas": "N304"
+    "correlativas": "N304-N303"
   },
   {
     "id": "N409",
@@ -361,15 +353,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 10,
-    "correlativas": "N207"
-  },
-  {
-    "id": "N406",
-    "materia": "Nuevas Tecnologías en Odontología Rehabilitadora",
-    "categoria": "Materias Obligatorias",
-    "grupo": "Quinto Año",
-    "level": 11,
-    "correlativas": "N302-N407"
+    "correlativas": "N207-N306"
   },
   {
     "id": "N503",
@@ -377,7 +361,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 11,
-    "correlativas": "N403-N408-N409"
+    "correlativas": "N403-N409"
   },
   {
     "id": "N502",
@@ -401,7 +385,7 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 12,
-    "correlativas": "N403-N407-N409"
+    "correlativas": "N403-N407"
   },
   {
     "id": "N504",
@@ -413,19 +397,11 @@
   },
   {
     "id": "N507",
-    "materia": "Odontología Legal y Forense",
+    "materia": "Odontología Forense",
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 12,
     "correlativas": "N213-N401"
-  },
-  {
-    "id": "N505",
-    "materia": "Módulo Asistencial de Urgencias Odontológicas",
-    "categoria": "Materias Obligatorias",
-    "grupo": "Sexto Año",
-    "level": 12,
-    "correlativas": "N308-N402"
   },
   {
     "id": "N508",
@@ -440,7 +416,7 @@
     "materia": "Odontología Integral Adultos",
     "categoria": "Fin de Carrera",
     "level": 13,
-    "correlativas": "N401-N402-N404-N405-N406"
+    "correlativas": "N401-N402-N404-N405"
   },
   {
     "id": "N601",
@@ -468,7 +444,7 @@
     "materia": "Programa Rural de Atención Odontológica",
     "categoria": "Materias Electivas",
     "grupo": "Módulo Electivo Asistencial Orientado",
-    "correlativas": "N409"
+    "correlativas": "N409-N403"
   },
   {
     "id": "N605",
@@ -482,7 +458,7 @@
     "materia": "Tomografía Computada en la Práctica Clínica Odontológica",
     "categoria": "Materias Electivas",
     "grupo": "Módulo Electivo Asistencial Orientado",
-    "correlativas": "N406"
+    "correlativas": "N407"
   },
   {
     "id": "N607",
@@ -490,5 +466,26 @@
     "categoria": "Materias Electivas",
     "grupo": "Módulo Electivo Asistencial Orientado",
     "correlativas": "N404"
+  },
+  {
+    "id": "N608",
+    "materia": "Módulo Asistencial Integrado de Baja Complejidad",
+    "categoria": "Materias Electivas",
+    "grupo": "Módulo Electivo Asistencial Orientado",
+    "correlativas": "N308-N310"
+  },
+  {
+    "id": "N609",
+    "materia": "Nuevas Tecnologías en Odontología Rehabilitadora",
+    "categoria": "Materias Electivas",
+    "grupo": "Módulo Electivo Asistencial Orientado",
+    "correlativas": "N302-N407"
+  },
+  {
+    "id": "N610",
+    "materia": "Módulo Asistencial de Urgencias Odontológicas",
+    "categoria": "Materias Electivas",
+    "grupo": "Módulo Electivo Asistencial Orientado",
+    "correlativas": "N304-N308"
   }
 ]

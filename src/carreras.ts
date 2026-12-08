@@ -181,11 +181,11 @@ export const CARRERAS: UserType.Carrera[] = [
   },
   {
     id: "fouba-odontologia-2021",
-    link: "https://odontologia.uba.ar/?page_id=14648",
+    link: "https://odontologia.uba.ar/carrera-de-odontologia-copy-2",
     ano: 2021,
     graph: plan(require("./data/fouba/odontologia-2021.json")),
     creditos: {
-      // 1 módulo electivo asistencial orientado. Los cursos optativos (20 hs) no los contamos
+      // Plan 2021 con modificatorias RESCS-2024-1828 y RESCS-2026-1141. 1 módulo electivo asistencial orientado (de 10). Los cursos optativos (20 hs) no los contamos
       electivas: 1,
     },
   },
