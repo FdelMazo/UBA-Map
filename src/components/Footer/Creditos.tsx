@@ -29,7 +29,7 @@ const Creditos = () => {
   );
 
   return (
-    <Box w={{ base: "12ch", md: "16ch" }}>
+    <Box flexShrink={0} whiteSpace="nowrap">
       <Stat p="0.4em" color="white" size="sm">
         <StatLabel>{cuentaCreditos ? "Créditos" : "Materias"}</StatLabel>
         <StatNumber>
