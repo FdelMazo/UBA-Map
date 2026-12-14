@@ -125,7 +125,15 @@
   },
   {
     "id": "MICRO",
-    "materia": "Microbiología, Parasitología e Inmunología",
+    "materia": "Microbiología y Parasitología I",
+    "categoria": "Materias Obligatorias",
+    "level": 4,
+    "grupo": "Ciclo Biomédico",
+    "correlativas": "QBIO-FISIO"
+  },
+  {
+    "id": "INMUNO",
+    "materia": "Inmunología Humana",
     "categoria": "Materias Obligatorias",
     "level": 4,
     "grupo": "Ciclo Biomédico",
@@ -153,7 +161,7 @@
     "categoria": "Materias Obligatorias",
     "level": 5,
     "grupo": "Ciclo Clínico",
-    "correlativas": "PATO1-FARMA1-MICRO"
+    "correlativas": "PATO1-FARMA1-MICRO-INMUNO"
   },
   {
     "id": "PATO2",
@@ -161,7 +169,7 @@
     "categoria": "Materias Obligatorias",
     "level": 5,
     "grupo": "Ciclo Clínico",
-    "correlativas": "PATO1-FARMA1-MICRO"
+    "correlativas": "PATO1-FARMA1-MICRO-INMUNO"
   },
   {
     "id": "SP1",
@@ -169,7 +177,15 @@
     "categoria": "Materias Obligatorias",
     "level": 5,
     "grupo": "Ciclo Clínico",
-    "correlativas": "PATO1-FARMA1-MICRO"
+    "correlativas": "PATO1-FARMA1-MICRO-INMUNO"
+  },
+  {
+    "id": "MICRO2",
+    "materia": "Microbiología y Parasitología II",
+    "categoria": "Materias Obligatorias",
+    "level": 5,
+    "grupo": "Ciclo Clínico",
+    "correlativas": "PATO1-FARMA1-MICRO-INMUNO"
   },
   {
     "id": "MED2",
@@ -352,7 +368,7 @@
     "materia": "Internado Anual Rotatorio",
     "categoria": "Fin de Carrera",
     "level": 12,
-    "requiere": 44,
+    "requiere": 46,
     "requiereCBC": true
   }
 ]
