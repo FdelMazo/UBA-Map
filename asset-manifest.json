@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/UBA-Map/static/js/main.e97cb65c.js",
+    "main.js": "/UBA-Map/static/js/main.fc44fe0c.js",
     "index.html": "/UBA-Map/index.html",
-    "main.e97cb65c.js.map": "/UBA-Map/static/js/main.e97cb65c.js.map"
+    "main.fc44fe0c.js.map": "/UBA-Map/static/js/main.fc44fe0c.js.map"
   },
   "entrypoints": [
-    "static/js/main.e97cb65c.js"
+    "static/js/main.fc44fe0c.js"
   ]
 }
