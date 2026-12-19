@@ -236,8 +236,14 @@ export const CARRERAS: UserType.Carrera[] = [
     link: "https://www.agro.uba.ar/carreras/agronomia",
     ano: 2017,
     graph: plan(require("./data/fauba/agronomia-2017.json")),
-    // Electivas y optativas se cuentan en créditos, no en materias: por ahora no las contamos
-    creditos: {},
+    // Plan 2017 con las modificaciones de Res CS 430/21 y 1096/23 (créditos del plan v2026:
+    // https://www.agro.uba.ar/sites/default/files/documentos/cartelera/agro-plan-2017-v2026.pdf).
+    // 13,5 créditos de electivas: 6 del área animal, 3,5 de la vegetal y 4 de libre elección.
+    // Los 2 créditos de optativas (oferta variable) no se cuentan: se registran con "Agregar Materia"
+    cuentaCreditos: true,
+    creditos: {
+      electivas: 13.5,
+    },
   },
   {
     id: "fmed-enfermeria-2019",

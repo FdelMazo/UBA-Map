@@ -3,37 +3,43 @@
     "id": "MAT",
     "materia": "Matemática",
     "categoria": "*CBC",
-    "level": -2
+    "level": -2,
+    "creditos": 9
   },
   {
     "id": "QUIMICA",
     "materia": "Química",
     "categoria": "*CBC",
-    "level": -2
+    "level": -2,
+    "creditos": 6
   },
   {
     "id": "ICSE",
     "materia": "Introducción al Conocimiento de la Sociedad y el Estado",
     "categoria": "*CBC",
-    "level": -2
+    "level": -2,
+    "creditos": 4
   },
   {
     "id": "BIOLOGIA",
     "materia": "Biología",
     "categoria": "*CBC",
-    "level": -1
+    "level": -1,
+    "creditos": 6
   },
   {
     "id": "BIOFISICA",
     "materia": "Física e Introducción a la Biofísica",
     "categoria": "*CBC",
-    "level": -1
+    "level": -1,
+    "creditos": 6
   },
   {
     "id": "IPC",
     "materia": "Introducción al Pensamiento Científico",
     "categoria": "*CBC",
-    "level": -1
+    "level": -1,
+    "creditos": 4
   },
   {
     "id": "CBC",
@@ -49,7 +55,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 1,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 5
   },
   {
     "id": "BIOMOL",
@@ -57,7 +64,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 1,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 4
   },
   {
     "id": "FISAPL",
@@ -65,7 +73,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 1,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 3
   },
   {
     "id": "ESTAD",
@@ -73,7 +82,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 1,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 5
   },
   {
     "id": "BOTMORF",
@@ -81,7 +91,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 2,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 4
   },
   {
     "id": "BIOQAPL",
@@ -89,7 +100,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 2,
-    "correlativas": "BIOMOL"
+    "correlativas": "BIOMOL",
+    "creditos": 4
   },
   {
     "id": "EDAF",
@@ -97,7 +109,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 2,
-    "correlativas": "QAPL-FISAPL"
+    "correlativas": "QAPL-FISAPL",
+    "creditos": 5
   },
   {
     "id": "CLIMA",
@@ -105,7 +118,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 2,
-    "correlativas": "ESTAD"
+    "correlativas": "ESTAD",
+    "creditos": 4
   },
   {
     "id": "BOTSIS",
@@ -113,7 +127,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 3,
-    "correlativas": "BOTMORF"
+    "correlativas": "BOTMORF",
+    "creditos": 4
   },
   {
     "id": "INGLES",
@@ -121,7 +136,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 3,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 2
   },
   {
     "id": "INFO",
@@ -129,7 +145,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Segundo Año",
     "level": 3,
-    "correlativas": "CBC"
+    "correlativas": "CBC",
+    "creditos": 2
   },
   {
     "id": "FISIOVEG",
@@ -137,7 +154,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 3,
-    "correlativas": "BIOQAPL-BOTMORF-CLIMA"
+    "correlativas": "BIOQAPL-BOTMORF-CLIMA",
+    "creditos": 4
   },
   {
     "id": "GEN",
@@ -145,7 +163,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 4,
-    "correlativas": "BIOQAPL-BOTMORF-ESTAD-INGLES"
+    "correlativas": "BIOQAPL-BOTMORF-ESTAD-INGLES",
+    "creditos": 5
   },
   {
     "id": "MICRO",
@@ -153,21 +172,32 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 4,
-    "correlativas": "BIOQAPL-EDAF"
+    "correlativas": "BIOQAPL-EDAF",
+    "creditos": 3
   },
   {
     "id": "BBPA",
-    "materia": "Bases Biológicas de la Producción Animal",
+    "materia": "Bases Biológicas para la Producción Animal",
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 4,
-    "correlativas": "BIOQAPL"
+    "correlativas": "BIOQAPL",
+    "creditos": 4
   },
   {
     "id": "TOPO",
     "materia": "Topografía Agrícola",
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
+    "level": 4,
+    "correlativas": "CBC",
+    "creditos": 4
+  },
+  {
+    "id": "TP1",
+    "materia": "Taller de Práctica I",
+    "creditos": 2,
+    "categoria": "Materias Obligatorias",
     "level": 4,
     "correlativas": "CBC"
   },
@@ -177,7 +207,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 5,
-    "correlativas": "FISIOVEG-BOTSIS"
+    "correlativas": "FISIOVEG-BOTSIS",
+    "creditos": 3
   },
   {
     "id": "ECO",
@@ -185,7 +216,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 5,
-    "correlativas": "BOTSIS-EDAF-FISIOVEG"
+    "correlativas": "BOTSIS-EDAF-FISIOVEG",
+    "creditos": 4
   },
   {
     "id": "NUTRI",
@@ -193,7 +225,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 5,
-    "correlativas": "BBPA-MICRO"
+    "correlativas": "BBPA-MICRO",
+    "creditos": 4
   },
   {
     "id": "ECOPOL",
@@ -201,7 +234,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 5,
-    "correlativas": "INFO-ESTAD"
+    "correlativas": "INFO-ESTAD",
+    "creditos": 4
   },
   {
     "id": "MODEST",
@@ -209,7 +243,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Tercer Año",
     "level": 6,
-    "correlativas": "ESTAD-INFO"
+    "correlativas": "ESTAD-INFO",
+    "creditos": 3
   },
   {
     "id": "FORRAJES",
@@ -217,7 +252,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 6,
-    "correlativas": "PRODVEG-NUTRI"
+    "correlativas": "PRODVEG-NUTRI",
+    "creditos": 5
   },
   {
     "id": "ECOAGR",
@@ -225,7 +261,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 6,
-    "correlativas": "ECOPOL"
+    "correlativas": "ECOPOL",
+    "creditos": 4
   },
   {
     "id": "MALEZAS",
@@ -233,7 +270,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 6,
-    "correlativas": "PRODVEG-ECO"
+    "correlativas": "PRODVEG-ECO",
+    "creditos": 2.5
   },
   {
     "id": "MEJGEN",
@@ -241,7 +279,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 7,
-    "correlativas": "MODEST-GEN"
+    "correlativas": "MODEST-GEN",
+    "creditos": 4
   },
   {
     "id": "TELEDET",
@@ -249,7 +288,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 7,
-    "correlativas": "ECO-TOPO-INFO"
+    "correlativas": "ECO-TOPO-INFO",
+    "creditos": 2
   },
   {
     "id": "FITOPAT",
@@ -257,7 +297,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 7,
-    "correlativas": "PRODVEG-MICRO"
+    "correlativas": "PRODVEG-MICRO",
+    "creditos": 3
   },
   {
     "id": "ZOO",
@@ -265,7 +306,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 7,
-    "correlativas": "PRODVEG-ECO"
+    "correlativas": "PRODVEG-ECO",
+    "creditos": 3
   },
   {
     "id": "FERT",
@@ -273,7 +315,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 8,
-    "correlativas": "ECO-MICRO"
+    "correlativas": "ECO-MICRO",
+    "creditos": 5
   },
   {
     "id": "MAQ",
@@ -281,7 +324,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 8,
-    "correlativas": "EDAF-TOPO"
+    "correlativas": "EDAF-TOPO",
+    "creditos": 5
   },
   {
     "id": "TTF",
@@ -289,7 +333,16 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Cuarto Año",
     "level": 8,
-    "correlativas": "GEN-TOPO-PRODVEG-ECO-NUTRI-ECOPOL-MODEST"
+    "correlativas": "GEN-TOPO-PRODVEG-ECO-NUTRI-ECOPOL-MODEST",
+    "creditos": 1
+  },
+  {
+    "id": "TP2",
+    "materia": "Taller de Práctica II",
+    "creditos": 2,
+    "categoria": "Materias Obligatorias",
+    "level": 8,
+    "correlativas": "TP1"
   },
   {
     "id": "SOCEXT",
@@ -297,7 +350,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 8,
-    "correlativas": "ECOAGR"
+    "correlativas": "ECOAGR",
+    "creditos": 4
   },
   {
     "id": "LECHE",
@@ -305,7 +359,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 9,
-    "correlativas": "NUTRI-MEJGEN"
+    "correlativas": "NUTRI-MEJGEN",
+    "creditos": 4
   },
   {
     "id": "CARNE",
@@ -313,7 +368,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 9,
-    "correlativas": "NUTRI-MEJGEN"
+    "correlativas": "NUTRI-MEJGEN",
+    "creditos": 4
   },
   {
     "id": "PROTVEG",
@@ -321,7 +377,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 9,
-    "correlativas": "FITOPAT-ZOO-MALEZAS"
+    "correlativas": "FITOPAT-ZOO-MALEZAS",
+    "creditos": 3
   },
   {
     "id": "DDHH",
@@ -329,7 +386,16 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 9,
-    "correlativas": "ECOAGR"
+    "correlativas": "ECOAGR",
+    "creditos": 1
+  },
+  {
+    "id": "TP3",
+    "materia": "Taller de Práctica III",
+    "creditos": 2,
+    "categoria": "Materias Obligatorias",
+    "level": 10,
+    "correlativas": "TP2"
   },
   {
     "id": "GRANOS",
@@ -337,7 +403,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 10,
-    "correlativas": "PROTVEG-MAQ-FERT"
+    "correlativas": "PROTVEG-MAQ-FERT",
+    "creditos": 6
   },
   {
     "id": "CONSERV",
@@ -345,7 +412,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 10,
-    "correlativas": "FORRAJES-MAQ-FERT"
+    "correlativas": "FORRAJES-MAQ-FERT",
+    "creditos": 5
   },
   {
     "id": "HORTI",
@@ -353,7 +421,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 10,
-    "correlativas": "PROTVEG-FERT"
+    "correlativas": "PROTVEG-FERT",
+    "creditos": 4
   },
   {
     "id": "RIEGO",
@@ -361,7 +430,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Quinto Año",
     "level": 10,
-    "correlativas": "MAQ-PRODVEG-FERT"
+    "correlativas": "MAQ-PRODVEG-FERT",
+    "creditos": 4
   },
   {
     "id": "ADMIN",
@@ -369,7 +439,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 11,
-    "correlativas": "ECOAGR-GRANOS-CONSERV"
+    "correlativas": "ECOAGR-GRANOS-CONSERV",
+    "creditos": 4
   },
   {
     "id": "FORESTAL",
@@ -377,7 +448,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 11,
-    "correlativas": "PROTVEG-FERT"
+    "correlativas": "PROTVEG-FERT",
+    "creditos": 4
   },
   {
     "id": "MERCADOS",
@@ -385,7 +457,8 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 11,
-    "correlativas": "ECOAGR-GRANOS"
+    "correlativas": "ECOAGR-GRANOS",
+    "creditos": 3
   },
   {
     "id": "FRUTI",
@@ -393,13 +466,199 @@
     "categoria": "Materias Obligatorias",
     "grupo": "Sexto Año",
     "level": 11,
-    "correlativas": "PROTVEG-RIEGO"
+    "correlativas": "PROTVEG-RIEGO",
+    "creditos": 3.5
   },
   {
     "id": "TF",
     "materia": "Trabajo Final",
     "categoria": "Fin de Carrera",
     "level": 12,
-    "correlativas": "TELEDET-TTF-SOCEXT-LECHE-CARNE-DDHH-HORTI-ADMIN-FORESTAL-MERCADOS-FRUTI"
+    "correlativas": "TELEDET-TTF-SOCEXT-LECHE-CARNE-DDHH-HORTI-ADMIN-FORESTAL-MERCADOS-FRUTI",
+    "creditos": 14
+  },
+  {
+    "id": "ACUI",
+    "materia": "Acuicultura",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "APIC",
+    "materia": "Apicultura",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "CALPEC",
+    "materia": "Calidad de Productos Pecuarios y Percepción del Consumidor",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "MEJANI",
+    "materia": "Mejoramiento Genético Animal",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "AVIAR",
+    "materia": "Producción Aviar",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "EQUINA",
+    "materia": "Producción Equina",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "PEQRUM",
+    "materia": "Producción de Pequeños Rumiantes",
+    "creditos": 3,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "PORCINA",
+    "materia": "Producción Porcina",
+    "creditos": 3,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "ALTERN",
+    "materia": "Producciones Animales Alternativas",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Animal",
+    "correlativas": "NUTRI-MEJGEN"
+  },
+  {
+    "id": "BIOTEC",
+    "materia": "Biotecnología Agrícola Experimental",
+    "creditos": 3.5,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Vegetal",
+    "correlativas": "FITOPAT-ZOO"
+  },
+  {
+    "id": "CULTIND",
+    "materia": "Cultivos Industriales",
+    "creditos": 4,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Vegetal",
+    "correlativas": "PRODVEG-MAQ-FERT"
+  },
+  {
+    "id": "FLORI",
+    "materia": "Floricultura",
+    "creditos": 3.5,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Vegetal",
+    "correlativas": "FITOPAT-ZOO"
+  },
+  {
+    "id": "MEJVEG",
+    "materia": "Mejoramiento Genético Vegetal",
+    "creditos": 3.5,
+    "categoria": "Materias Electivas",
+    "grupo": "Área Producción Vegetal",
+    "correlativas": "PRODVEG-MEJGEN"
+  },
+  {
+    "id": "AGROECO",
+    "materia": "Agroecología",
+    "creditos": 4,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "PRODVEG-ECOAGR"
+  },
+  {
+    "id": "CAMPES",
+    "materia": "Agroecosistemas Campesinos",
+    "creditos": 4,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "PRODVEG-ECOAGR"
+  },
+  {
+    "id": "CADENAS",
+    "materia": "Gestión Competitiva de Cadenas Agroalimentarias",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "GRANOS"
+  },
+  {
+    "id": "PROYEC",
+    "materia": "Gestión de Proyectos",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "ECOAGR"
+  },
+  {
+    "id": "IMPACTO",
+    "materia": "Impacto Ambiental en Agroecosistemas",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "FERT"
+  },
+  {
+    "id": "INVEXT",
+    "materia": "Investigación y Extensión Rural en Agroecología",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "SOCEXT"
+  },
+  {
+    "id": "PLANEST",
+    "materia": "Planeamiento Estratégico de la Empresa Agropecuaria",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "GRANOS-CONSERV"
+  },
+  {
+    "id": "ESPVER",
+    "materia": "Planificación y Diseño de Espacios Verdes",
+    "creditos": 4,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "TELEDET-FORESTAL"
+  },
+  {
+    "id": "POLAMB",
+    "materia": "Política Ambiental en el Sector Agropecuario",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "ECOAGR"
+  },
+  {
+    "id": "TURISMO",
+    "materia": "Turismo Rural",
+    "creditos": 2,
+    "categoria": "Materias Electivas",
+    "grupo": "Área de Libre Elección",
+    "correlativas": "SOCEXT"
   }
 ]
