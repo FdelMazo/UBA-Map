@@ -3,19 +3,24 @@ import { ChevronDownIcon } from "@chakra-ui/icons";
 import {
   Button,
   Icon,
-  Input,
+  Image,
   Link,
+  Popover,
+  PopoverBody,
+  PopoverContent,
+  PopoverTrigger,
+  SimpleGrid,
   Tooltip,
   Box,
-  Flex,
   Text,
   Badge,
   useColorModeValue,
   BadgeProps,
+  useDisclosure,
 } from "@chakra-ui/react";
-import { useCombobox } from "downshift";
+import { motion } from "framer-motion";
 import { CARRERAS } from "../../carreras";
-import { FACULTADES, Plan, TODOS_LOS_PLANES } from "../../facultades";
+import { Facultad, FACULTADES, TODOS_LOS_PLANES } from "../../facultades";
 import { GraphContext, UserContext } from "../../MapContext";
 
 const AnoBadge = ({
@@ -26,6 +31,8 @@ const AnoBadge = ({
   const activeVariant = useColorModeValue("solid", "subtle");
   const commonProps = {
     mx: 1,
+    px: 2,
+    py: 0.5,
     variant: active ? activeVariant : "outline",
     textAlign: "center" as const,
     // Centrado con el texto (sino queda apoyado en la linea base, mas abajo que el titulo)
@@ -40,18 +47,12 @@ const AnoBadge = ({
   );
 };
 
-const normalizar = (s: string) =>
-  s
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
-
-// Componente para elegir carrera
+// Componente para elegir carrera: grilla de facultades y, debajo, las carreras de la elegida
 const DropdownCarreras = () => {
   const { user } = React.useContext(UserContext);
   const { changeCarrera } = React.useContext(GraphContext);
-  const [busqueda, setBusqueda] = React.useState("");
-  const inputRef = React.useRef<HTMLInputElement>(null);
+  const { isOpen, onOpen, onClose } = useDisclosure();
+  const [facultad, setFacultad] = React.useState<Facultad>();
 
   const carrera = React.useMemo(() => {
     const plan = TODOS_LOS_PLANES.find((p) =>
@@ -61,73 +62,44 @@ const DropdownCarreras = () => {
     return { nombre, nombrecorto, plan };
   }, [user.carrera.id]);
 
-  // La facultad de la carrera actual va primera, y la carrera actual primera dentro de ella
-  const facultades = React.useMemo(() => {
-    const esActual = (p: Plan) => p === carrera.plan;
-    return FACULTADES.map((f) => ({
-      ...f,
-      planes: [
-        ...f.planes.filter(esActual),
-        ...f.planes.filter((p) => !esActual(p)),
-      ],
-    })).sort(
-      (a, b) =>
-        Number(b.planes.some(esActual)) - Number(a.planes.some(esActual)),
-    );
-  }, [carrera.plan]);
+  // Al abrir, arranca en la facultad de la carrera actual
+  const seleccionada =
+    facultad ??
+    FACULTADES.find((f) => carrera.plan && f.planes.includes(carrera.plan)) ??
+    FACULTADES[0]!;
 
-  const filtradas = facultades
-    .map((f) => ({
-      nombre: f.nombre,
-      planes: f.planes.flatMap((p) =>
-        normalizar(`${f.nombre} ${f.nombrecorto} ${p.nombre}`).includes(
-          normalizar(busqueda),
-        )
-          ? p.planes.map((id) => ({ id, nombre: p.nombre }))
-          : [],
-      ),
-    }))
-    .filter((f) => f.planes.length);
-  const items = filtradas.flatMap((f) => f.planes);
-
-  // Downshift maneja el teclado (flechas, Enter, Escape) y abrir/cerrar
-  const {
-    isOpen,
-    getToggleButtonProps,
-    getMenuProps,
-    getInputProps,
-    getItemProps,
-    highlightedIndex,
-    setInputValue,
-  } = useCombobox({
-    items,
-    selectedItem: null,
-    itemToString: () => "",
-    defaultHighlightedIndex: 0,
-    onInputValueChange: ({ inputValue }) => setBusqueda(inputValue ?? ""),
-    onSelectedItemChange: ({ selectedItem }) =>
-      selectedItem && changeCarrera(selectedItem.id),
-  });
-
-  React.useEffect(() => {
-    if (isOpen) inputRef.current?.focus();
-    else setInputValue("");
-  }, [isOpen, setInputValue]);
-  const menuBg = useColorModeValue("white", "gray.700");
-  const highlightBg = useColorModeValue("gray.100", "whiteAlpha.200");
-
-  const groupTitleProps = {
-    textTransform: "uppercase" as const,
-    letterSpacing: "wider",
-    fontSize: "0.65rem",
-    fontWeight: "semibold",
-    color: useColorModeValue("gray.500", "gray.400"),
-    mb: 1,
+  const elegir = (id: string) => {
+    onClose();
+    setFacultad(undefined);
+    // Cambiar de carrera rearma todo el grafo y traba el hilo: esperamos a que termine la animacion de cierre
+    setTimeout(() => changeCarrera(id), 200);
   };
+
+  // Mide la lista de carreras para animar el cambio de alto al cambiar de facultad
+  const listaRef = React.useRef<HTMLDivElement>(null);
+  const [altoLista, setAltoLista] = React.useState<number | "auto">("auto");
+  React.useLayoutEffect(() => {
+    const el = listaRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setAltoLista(el.offsetHeight));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [isOpen]);
+
+  const menuBg = useColorModeValue("white", "gray.700");
+  const subtitleColor = useColorModeValue("gray.500", "gray.400");
 
   return (
     <Box minW={0} display="flex" alignItems="center">
-      <Box minW={0} position="relative">
+      <Popover
+        isOpen={isOpen}
+        onOpen={onOpen}
+        onClose={() => {
+          onClose();
+          setFacultad(undefined);
+        }}
+        placement="bottom-end"
+      >
         <Tooltip
           placement="bottom"
           label={
@@ -145,107 +117,142 @@ const DropdownCarreras = () => {
             )
           }
         >
-          <Button
-            {...getToggleButtonProps()}
-            colorScheme="whiteAlpha"
-            variant="outline"
-            color="white"
-            borderRadius="md"
-            size={{ base: "sm", md: "md" }}
-            mr={{ base: 0, md: 2 }}
-            maxW="100%"
-            rightIcon={<ChevronDownIcon />}
-          >
-            {user.carrera.beta && (
-              <Badge variant="subtle" mr={1} colorScheme="purple">
-                BETA
-              </Badge>
-            )}
-            <Box
-              as="span"
-              overflow="hidden"
-              textOverflow="ellipsis"
-              display={{ base: "inline", md: "none" }}
-            >
-              {carrera.nombrecorto}
-            </Box>
-            <Box
-              as="span"
-              overflow="hidden"
-              textOverflow="ellipsis"
-              display={{ base: "none", md: "inline" }}
-            >
-              {carrera.nombre}
-            </Box>
-            <AnoBadge ano={user.carrera.ano} active={true} />
-          </Button>
+          {/* Box intermedio: Tooltip y PopoverTrigger necesitan cada uno su ref */}
+          <Box minW={0} maxW="100%">
+            <PopoverTrigger>
+              <Button
+                colorScheme="whiteAlpha"
+                variant="outline"
+                color="white"
+                borderRadius="md"
+                size={{ base: "sm", md: "md" }}
+                mr={{ base: 0, md: 2 }}
+                maxW="100%"
+                rightIcon={<ChevronDownIcon />}
+              >
+                {user.carrera.beta && (
+                  <Badge variant="subtle" mr={1} colorScheme="purple">
+                    BETA
+                  </Badge>
+                )}
+                <Box
+                  as="span"
+                  overflow="hidden"
+                  textOverflow="ellipsis"
+                  display={{ base: "inline", md: "none" }}
+                >
+                  {carrera.nombrecorto}
+                </Box>
+                <Box
+                  as="span"
+                  overflow="hidden"
+                  textOverflow="ellipsis"
+                  display={{ base: "none", md: "inline" }}
+                >
+                  {carrera.nombre}
+                </Box>
+                <AnoBadge ano={user.carrera.ano} active={true} />
+              </Button>
+            </PopoverTrigger>
+          </Box>
         </Tooltip>
-        <Box
-          display={isOpen ? "block" : "none"}
-          position="absolute"
-          right={0}
-          mt={1}
-          zIndex="dropdown"
-          w="28rem"
-          maxW="95vw"
-          py={2}
-          bg={menuBg}
-          borderRadius="md"
-          borderWidth={1}
-          boxShadow="lg"
-        >
-          <Box px={3} pb={2}>
-            <Input
-              {...getInputProps({ ref: inputRef })}
-              size="sm"
-              placeholder="Buscar carrera o facultad"
-            />
-          </Box>
-          <Box
-            {...getMenuProps()}
-            as="ul"
-            maxH={{ base: "50vh", md: "70vh" }}
+        <PopoverContent w="28rem" maxW="95vw" bg={menuBg}>
+          <PopoverBody
+            maxH={{ base: "70vh", md: "80vh" }}
             overflowY="auto"
+            // Reserva el lugar de la scrollbar: sino la grilla se corre cuando aparece
+            sx={{ scrollbarGutter: "stable" }}
           >
-            {filtradas.map((f) => (
-              <Box as="li" key={f.nombre} listStyleType="none">
-                <Text {...groupTitleProps} px={3} pt={2}>
+            <SimpleGrid columns={{ base: 2, md: 3 }} spacing={2}>
+              {FACULTADES.map((f) => (
+                <Button
+                  key={f.nombre}
+                  aria-pressed={f === seleccionada}
+                  size="sm"
+                  h="auto"
+                  py={2}
+                  whiteSpace="normal"
+                  flexDirection="column"
+                  fontSize="xs"
+                  fontWeight="normal"
+                  colorScheme={f === seleccionada ? "blue" : "gray"}
+                  variant={f === seleccionada ? "solid" : "outline"}
+                  // solid no tiene borde: sin esto la fila se achica 2px al seleccionarla
+                  borderWidth="1px"
+                  borderColor={f === seleccionada ? "transparent" : undefined}
+                  onClick={() => setFacultad(f)}
+                >
+                  {/* Fondo blanco: varios logos son oscuros o transparentes */}
+                  <Image
+                    src={`${process.env.PUBLIC_URL}/facultades/${f.logo}`}
+                    alt=""
+                    h={8}
+                    maxW="100%"
+                    objectFit="contain"
+                    bg="white"
+                    borderRadius="sm"
+                    p={0.5}
+                    mb={1}
+                  />
                   {f.nombre}
+                </Button>
+              ))}
+            </SimpleGrid>
+            <motion.div
+              initial={false}
+              animate={{ height: altoLista }}
+              transition={{ duration: 0.2, ease: "easeOut" }}
+              style={{ overflow: "hidden" }}
+            >
+              <div ref={listaRef}>
+                <Text
+                  pt={4}
+                  mb={1}
+                  textTransform="uppercase"
+                  letterSpacing="wider"
+                  fontSize="0.65rem"
+                  fontWeight="semibold"
+                  color={subtitleColor}
+                >
+                  Carreras de la {seleccionada.nombre}
                 </Text>
-                {f.planes.map((item) => {
-                  const index = items.indexOf(item);
-                  const active = item.id === user.carrera.id;
-                  return (
-                    <Flex
-                      {...getItemProps({ item, index })}
-                      key={item.id}
-                      align="center"
-                      justify="space-between"
-                      gap={4}
-                      px={3}
-                      py={1.5}
-                      cursor="pointer"
-                      bg={highlightedIndex === index ? highlightBg : undefined}
-                    >
-                      <Text
+                {seleccionada.planes.flatMap((p) =>
+                  p.planes.map((id) => {
+                    const active = id === user.carrera.id;
+                    return (
+                      <Button
+                        key={id}
+                        aria-pressed={active}
+                        colorScheme={active ? "blue" : "gray"}
+                        variant={active ? "solid" : "ghost"}
+                        w="100%"
+                        h="auto"
+                        py={2.5}
+                        px={2}
+                        justifyContent="space-between"
                         fontWeight={active ? "bold" : "normal"}
-                        noOfLines={1}
+                        onClick={() => elegir(id)}
                       >
-                        {item.nombre}
-                      </Text>
-                      <AnoBadge
-                        flexShrink={0}
-                        active={active}
-                        ano={CARRERAS.find((c) => c.id === item.id)?.ano ?? 0}
-                      />
-                    </Flex>
-                  );
-                })}
-              </Box>
-            ))}
-          </Box>
-        </Box>
-      </Box>
+                        <Text noOfLines={1}>{p.nombre}</Text>
+                        <AnoBadge
+                          flexShrink={0}
+                          active={active}
+                          // Sobre el fondo azul, el badge toma el color del texto del boton
+                          {...(active && {
+                            bg: "blackAlpha.200",
+                            color: "inherit",
+                          })}
+                          ano={CARRERAS.find((c) => c.id === id)?.ano ?? 0}
+                        />
+                      </Button>
+                    );
+                  }),
+                )}
+              </div>
+            </motion.div>
+          </PopoverBody>
+        </PopoverContent>
+      </Popover>
       <Tooltip
         closeOnClick
         hasArrow
